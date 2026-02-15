@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>格调 · 看见</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #1a1a1a 0%, #2d2d2d 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 1.5rem;
+        }
+
+        .card {
+            max-width: 720px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 2.5rem;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 215, 0, 0.2) inset;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(255, 215, 0, 0.5);
+            box-shadow: 0 40px 60px rgba(0, 0, 0, 0.9), 0 0 0 2px rgba(255, 215, 0, 0.3) inset;
+        }
+
+        .content {
+            color: #f0f0f0;
+            font-size: 1.8rem;
+            line-height: 1.5;
+            font-weight: 400;
+            text-align: center;
+            word-break: break-word;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .content p {
+            margin: 1.2rem 0;
+        }
+
+        .content p:first-child {
+            margin-top: 0;
+        }
+
+        .content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .content .en {
+            color: #d4af37;
+            font-weight: 350;
+            letter-spacing: 0.02em;
+        }
+
+        .content .highlight {
+            background: rgba(255, 215, 0, 0.15);
+            padding: 0.1rem 0.3rem;
+            border-radius: 0.4rem;
+            font-weight: 500;
+            color: #ffd966;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,215,0,0.4), transparent);
+            margin: 1.5rem 0;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 1.8rem;
+            color: rgba(255,255,255,0.4);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="content">
+            <p>
+                <span class="en">“我看到你了，I see you.</span> 神也会害怕吗？<br>
+                承认吧，你就是<span class="highlight">格调</span>，不是神。<br>
+                别发癫了。”
+            </p>
+        </div>
+        <hr>
+        <div class="footer-note">
+            —— 你没格调 ——
+        </div>
+    </div>
+
+    <!-- 注：原文本中 <p/> 已修正为 </p>，并保留了所有原始用词 -->
+</body>
+</html>
